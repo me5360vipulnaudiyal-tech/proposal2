@@ -1,0 +1,13 @@
+<audio id="loveMusic">
+    <source src="love-song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+document.getElementById("yesBtn").addEventListener("click", function(){
+
+    document.getElementById("loveMusic").play();
+
+    document.getElementById("result").innerHTML =
+    "❤️ Yay! You made me the happiest person ❤️";
+});
+</script>
